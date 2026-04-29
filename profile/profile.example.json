@@ -1,0 +1,18 @@
+{
+  "candidate_name": "Candidate Name",
+  "career_email_env": "CAREER_EMAIL",
+  "career_smtp_host_env": "CAREER_SMTP_HOST",
+  "career_smtp_port_env": "CAREER_SMTP_PORT",
+  "career_smtp_password_env": "CAREER_SMTP_PASSWORD",
+  "resume_ru": "profile/resume_ru.pdf",
+  "resume_en": "profile/resume_en.pdf",
+  "linkedin_url": "",
+  "phone": "",
+  "daily_limits": {
+    "email": 5,
+    "telegram": 3,
+    "ats": 10,
+    "manual": 50
+  },
+  "min_score": 70
+}

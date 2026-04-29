@@ -1,0 +1,96 @@
+{
+  "profile_name": "replace_me",
+  "summary": "Describe the target career direction in 1-2 sentences.",
+  "role_families": [
+    "product manager",
+    "business analyst",
+    "support specialist"
+  ],
+  "locations": [
+    "remote",
+    "worldwide"
+  ],
+  "languages": [
+    "english",
+    "russian"
+  ],
+  "preferences": [
+    "customer-facing work",
+    "cross-functional collaboration",
+    "entry-friendly roles"
+  ],
+  "avoid": [
+    "senior-only roles",
+    "people management"
+  ],
+  "letter_signature": "Your Name",
+  "cover_letter_language": "russian",
+  "candidate_bio": "Paste a factual candidate background here. Include true experience only.",
+  "fallback_queries": [
+    "product manager remote site:linkedin.com/jobs/view",
+    "business analyst remote site:hh.ru/vacancy",
+    "support specialist remote russian language"
+  ],
+  "hh_search_texts": [
+    "product manager",
+    "business analyst"
+  ],
+  "habr_search_texts": [
+    "product manager",
+    "business analyst"
+  ],
+  "default_direct_sources": "",
+  "required_patterns": [
+    "\\bproduct manager\\b",
+    "\\bbusiness analyst\\b",
+    "\\bsupport specialist\\b"
+  ],
+  "direct_source_scoped_sources": [],
+  "direct_source_positive_patterns": [],
+  "core_positive_patterns": [
+    "product",
+    "analysis",
+    "support"
+  ],
+  "secondary_positive_patterns": [
+    "documentation",
+    "stakeholder",
+    "research"
+  ],
+  "integration_positive_patterns": [
+    "api",
+    "sql",
+    "crm"
+  ],
+  "remote_patterns": [
+    "remote",
+    "удален",
+    "worldwide"
+  ],
+  "language_patterns": [
+    "рус",
+    "russian speaking",
+    "на русском"
+  ],
+  "seniority_patterns": [
+    "senior",
+    "lead",
+    "head of",
+    "director",
+    "principal",
+    "manager"
+  ],
+  "exclude_patterns": [
+    "senior only",
+    "head of",
+    "people management"
+  ],
+  "automation_negative_patterns": [],
+  "automation_intern_negative_patterns": [],
+  "hard_exclude_patterns": [],
+  "source_priority": {
+    "telegram": 10,
+    "hh.ru": 10,
+    "habr": 8
+  }
+}

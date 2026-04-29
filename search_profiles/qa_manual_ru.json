@@ -1,0 +1,227 @@
+{
+  "profile_name": "qa_manual_ru",
+  "summary": "Transition to Junior QA Engineer. Product Marketing Manager with hands-on UAT, functional testing, API testing, and test documentation experience from production environment.",
+  "role_families": [
+    "junior qa engineer",
+    "manual qa engineer",
+    "qa analyst",
+    "test analyst",
+    "uat tester",
+    "quality assurance specialist",
+    "product qa",
+    "software tester",
+    "junior test engineer",
+    "qa trainee",
+    "qa intern"
+  ],
+  "locations": [
+    "remote",
+    "worldwide",
+    "any country",
+    "russian-speaking",
+    "europe",
+    "cis"
+  ],
+  "languages": [
+    "russian",
+    "english"
+  ],
+  "preferences": [
+    "manual testing",
+    "functional testing",
+    "UAT / acceptance testing",
+    "API testing",
+    "product/business logic validation",
+    "e-commerce / fintech / marketplace",
+    "junior friendly roles"
+  ],
+  "avoid": [
+    "pure automation-only roles",
+    "senior-only roles",
+    "generic category pages"
+  ],
+  "letter_signature": "Сергей",
+  "cover_letter_language": "russian",
+  "candidate_bio": "Кандидат: переход с позиции Product Marketing Manager на Junior QA Engineer.\n\nТекущая позиция: Product Marketing Manager, nstashop.kz (Алматы), февраль 2024 — настоящее время.\nQA-релевантный опыт (выполнял в рамках роли):\n- Функциональное и приёмочное тестирование (UAT) новых фич перед релизом: выявлял критические дефекты в бизнес-логике и UI, предотвращая попадание ошибок в продакшн.\n- Составлял и проверял пользовательские сценарии для ключевых потоков (воронка продаж, оформление заказа, платёжные сценарии). Писал тест-кейсы и чек-листы.\n- Тестирование API-интеграций: проверка корректности запросов/ответов, статус-кодов и структуры данных.\n- Настройка и вывод интеграций с агрегаторами (Яндекс, Volt, Халык, Glovo) — полный цикл от тестирования до запуска.\n- Формализация Acceptance Criteria для новых фич: снизил количество переделок между командами.\n- Анализ пользовательских путей (CJM) на основе продуктовой аналитики: приоритизация тест-сценариев по влиянию на конверсию.\n- Выстроил процесс передачи баг-репортов между дизайном, разработкой и бизнесом — ускорил цикл исправления дефектов.\n\nПредыдущий опыт: Руководитель направления BI-решений, Первый БИТ (Москва), август 2021 — апрель 2022.\n- Анализировал требования клиентов, контролировал качество материалов и решений.\n- Координировал команду для внедрения BI-решений, отслеживая каждый этап разработки и внедрения.\n- Участвовал в разработке и тестировании новых функций.\n\nЦелевая позиция: Junior QA Engineer (manual), удалённо или в любой стране, главное чтобы вакансия была на русском языке или позволяла отклик/работу на русском.\nКлючевые сильные стороны: реальный опыт UAT/функционального тестирования в продакшн-среде, знание API-тестирования, написание тестовой документации, понимание бизнес-процессов и продуктовой логики.\n",
+  "fallback_queries": [
+    "junior qa инженер удаленно site:hh.ru/vacancy",
+    "ручной тестировщик удаленно site:hh.ru/vacancy",
+    "тестировщик junior удаленно site:career.habr.com/vacancies",
+    "qa аналитик удаленно site:career.habr.com/vacancies",
+    "ручное тестирование junior site:hh.ru/vacancy",
+    "qa engineer удаленно site:career.habr.com/vacancies",
+    "тестировщик удаленно site:djinni.co",
+    "manual qa удаленно site:djinni.co",
+    "qa tester project remote на русском",
+    "фриланс тестировщик сайта удаленно",
+    "project qa tester remote russian language",
+    "junior qa engineer remote site:linkedin.com/jobs/view",
+    "manual qa engineer remote russian language site:linkedin.com/jobs/view",
+    "uat tester remote site:jobs.lever.co",
+    "junior qa engineer remote site:boards.greenhouse.io",
+    "quality assurance specialist remote site:ashbyhq.com",
+    "software tester remote site:jobs.lever.co",
+    "junior qa engineer remote site:wellfound.com/jobs",
+    "manual qa remote russian speaking site:jobs.lever.co"
+  ],
+  "hh_search_texts": [
+    "junior qa engineer",
+    "manual qa",
+    "qa analyst",
+    "тестировщик junior",
+    "ручное тестирование",
+    "qa инженер",
+    "test analyst",
+    "uat тестировщик",
+    "тестировщик удаленно",
+    "qa специалист",
+    "junior tester",
+    "приемочное тестирование"
+  ],
+  "habr_search_texts": [
+    "junior qa",
+    "manual qa",
+    "qa analyst",
+    "тестировщик",
+    "ручное тестирование",
+    "qa engineer",
+    "test analyst"
+  ],
+  "default_direct_sources": "ingamejob,talanto,getmatch,flru,freelancehunt,weblancer,qajobboard",
+  "required_patterns": [
+    "\\bqa\\b",
+    "quality assurance",
+    "quality control",
+    "\\bqc specialist\\b",
+    "\\btester\\b",
+    "\\btest engineer\\b",
+    "\\bmanual qa\\b",
+    "\\bqa engineer\\b",
+    "\\bqa analyst\\b",
+    "\\bтестиров\\w+\\b",
+    "контроль качества"
+  ],
+  "direct_source_scoped_sources": [
+    "talanto",
+    "getmatch",
+    "geekjob",
+    "grintern",
+    "ingamejob",
+    "flru",
+    "freelancehunt",
+    "weblancer",
+    "qajobboard"
+  ],
+  "direct_source_positive_patterns": [
+    "\\bqa\\b",
+    "quality assurance",
+    "quality control",
+    "\\bqc specialist\\b",
+    "\\bqa engineer\\b",
+    "\\bmanual qa\\b",
+    "\\bqa analyst\\b",
+    "\\btest engineer\\b",
+    "\\bтестиров\\w+\\b",
+    "инженер по тестированию",
+    "тестировщик по"
+  ],
+  "core_positive_patterns": [
+    "manual qa",
+    "manual testing",
+    "ручн",
+    "uat",
+    "acceptance",
+    "test analyst",
+    "qa analyst",
+    "product qa"
+  ],
+  "secondary_positive_patterns": [
+    "функциональн",
+    "тестировщик по",
+    "бизнес-логик",
+    "чек-лист",
+    "тест-кейс"
+  ],
+  "integration_positive_patterns": [
+    "api",
+    "rest",
+    "postman",
+    "интеграц"
+  ],
+  "remote_patterns": [
+    "remote",
+    "удален",
+    "worldwide",
+    "any country"
+  ],
+  "language_patterns": [
+    "рус",
+    "russian speaking",
+    "на русском",
+    "русскоязыч"
+  ],
+  "seniority_patterns": [
+    "senior",
+    "sr.",
+    " sr ",
+    "lead",
+    "manager",
+    "head of",
+    "director",
+    "principal",
+    "staff engineer",
+    "architect",
+    "team lead"
+  ],
+  "exclude_patterns": [
+    "senior",
+    "lead",
+    "automation only",
+    "sdet",
+    "performance engineer",
+    "expert"
+  ],
+  "automation_negative_patterns": [
+    "automation",
+    "aqa",
+    "playwright",
+    "jest",
+    "selenium",
+    "cypress",
+    "autotest",
+    "автотест"
+  ],
+  "automation_intern_negative_patterns": [
+    "automation",
+    "aqa",
+    "playwright",
+    "selenium",
+    "typescript",
+    "c#",
+    "java"
+  ],
+  "hard_exclude_patterns": [
+    "head of qa",
+    "qa lead",
+    "lead qa",
+    "qa manager",
+    "test manager",
+    "director of qa",
+    "руководитель группы тестирования",
+    "руководитель тестирования"
+  ],
+  "source_priority": {
+    "telegram": 12,
+    "hh.ru": 12,
+    "habr": 12,
+    "flru": 12,
+    "weblancer": 12,
+    "freelancehunt": 12,
+    "djinni": 8,
+    "getmatch": 8,
+    "geekjob": 8,
+    "grintern": 8,
+    "talanto": 5,
+    "ingamejob": 5
+  }
+}
